@@ -81,6 +81,14 @@ Once the [Markdown](#what-is-markdown) files for each page have been created, th
   * [book-of-mormon-1852-sparse.txt](https://github.com/lds-restoration-documents/1852-richards-liverpool-book-of-mormon/blob/main/book-of-mormon-1852-sparse.txt)
   * [printer-typos.md](https://github.com/lds-restoration-documents/1852-richards-liverpool-book-of-mormon/blob/main/printer-typos.md)
 
+* [1879 Liverpool Edition of The Book of Mormon](https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon)
+  * [Transcribed Pages](https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon/tree/main/book-of-mormon-1879-pages)
+  * [book-of-mormon-1879.md](https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon/blob/main/book-of-mormon-1879.md)
+  * [book-of-mormon-1879.txt](https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon/blob/main/book-of-mormon-1879.txt)
+  * [book-of-mormon-1879-sparse-verses.txt](https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon/blob/main/book-of-mormon-1879-sparse-verses.txt)
+  * [book-of-mormon-1879-sparse.txt](https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon/blob/main/book-of-mormon-1879-sparse.txt)
+  * [printer-typos.md](https://github.com/lds-restoration-documents/1879-pratt-liverpool-book-of-mormon/blob/main/printer-typos.md)
+
 ### Book of Commandments
 
 * [1833 Book of Commandments](https://github.com/lds-restoration-documents/1833-phelps-zion-book-of-commandments)
