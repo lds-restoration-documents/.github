@@ -40,7 +40,7 @@ Once the [Markdown](#what-is-markdown) files for each page have been created, th
     * [printers-manuscript-compositor-marks.md](https://github.com/lds-restoration-documents/1829-cowdery-smith-book-of-mormon-printers-manuscript/blob/main/printers-manuscript-compositor-marks.md)
     * [printers-manuscript-compositor-marks.txt](https://github.com/lds-restoration-documents/1829-cowdery-smith-book-of-mormon-printers-manuscript/blob/main/printers-manuscript-compositor-marks.txt)
     * [printers-manuscript-compositor-marks-sparse.txt](https://github.com/lds-restoration-documents/1829-cowdery-smith-book-of-mormon-printers-manuscript/blob/main/printers-manuscript-compositor-marks-sparse.txt)
-  * Printer's Manuscript with Scribal Corrections + Compositor Marks + 1837 Emmendations
+  * Printer's Manuscript with Scribal Corrections + Compositor Marks + 1837 Emendations
     * [printers-manuscript-1837-emendations.md](https://github.com/lds-restoration-documents/1829-cowdery-smith-book-of-mormon-printers-manuscript/blob/main/printers-manuscript-1837-emendations.md)
     * [printers-manuscript-1837-emendations.txt](https://github.com/lds-restoration-documents/1829-cowdery-smith-book-of-mormon-printers-manuscript/blob/main/printers-manuscript-1837-emendations.txt)
     * [printers-manuscript-1837-emendations-sparse.txt](https://github.com/lds-restoration-documents/1829-cowdery-smith-book-of-mormon-printers-manuscript/blob/main/printers-manuscript-1837-emendations-sparse.txt)
